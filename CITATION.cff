@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the paper and this dataset."
+title: "Source data and plot scripts for: Quantification of ionic losses in perovskite solar cells by experimentally determining the \"ion-free\" voltage"
+type: dataset
+license: CC-BY-4.0
+authors:
+  - {family-names: "Torre Cachafeiro", given-names: "Miguel"}
+  - {family-names: "Shaji", given-names: "Sharun P."}
+  - {family-names: "Lai", given-names: "Huagui"}
+  - {family-names: "Ji", given-names: "Fuxiang"}
+  - {family-names: "Diethelm", given-names: "Matthias"}
+  - {family-names: "Tress", given-names: "Wolfgang"}
+preferred-citation:
+  type: article
+  title: "Quantification of ionic losses in perovskite solar cells by experimentally determining the \"ion-free\" voltage"
+  authors:
+    - {family-names: "Torre Cachafeiro", given-names: "Miguel"}
+    - {family-names: "Shaji", given-names: "Sharun P."}
+    - {family-names: "Lai", given-names: "Huagui"}
+    - {family-names: "Ji", given-names: "Fuxiang"}
+    - {family-names: "Diethelm", given-names: "Matthias"}
+    - {family-names: "Tress", given-names: "Wolfgang"}
+  year: 2026
+  url: "https://arxiv.org/abs/2612.16765"
